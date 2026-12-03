@@ -1,0 +1,14 @@
+{
+  "name": "oauth-pkce-from-scratch",
+  "version": "1.0.0",
+  "description": "OAuth 2.0 Authorization Code + PKCE (authorization server, client, resource server) using only Node.js built-ins",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "node --test test/*.test.js"
+  },
+  "dependencies": {},
+  "devDependencies": {}
+}
